@@ -46,3 +46,11 @@ html,body{margin:0;background:var(--soft);color:var(--ink);font-family:system-ui
 .gal img:nth-child(3n+1){grid-column:span 2;height:190px}
 .top{padding-bottom:50px}
 .call:active{transform:scale(.98)}
+
+.tiles a:last-child:nth-child(odd){grid-column:1/-1}
+.doc{background:var(--soft);border:1px solid #dbe9f5;border-radius:18px;padding:18px 16px;text-align:center}
+.doc i{display:inline-flex;width:64px;height:64px;border-radius:50%;background:var(--b1);color:#fff;align-items:center;justify-content:center;margin-bottom:8px}
+.doc b{display:block;font-size:22px;color:var(--b1);line-height:1.4}
+.doc span{display:block;font-size:14px;font-weight:600;color:#17868a;margin-top:2px}
+.doc .num{display:inline-block;margin-top:12px;padding:8px 20px;border-radius:99px;background:#fff;border:1px solid #dbe9f5;color:var(--ink);text-decoration:none;font-size:21px;font-weight:800;letter-spacing:.04em}
+.doc .num:active{transform:scale(.98)}
